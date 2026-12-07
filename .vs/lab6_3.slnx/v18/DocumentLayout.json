@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68815463-780C-1459-D0C7-8F1F17771525}|UnitTest6_3\\UnitTest6_3.vcxproj|C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\UnitTest6_3\\UnitTest6_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68815463-780C-1459-D0C7-8F1F17771525}|UnitTest6_3\\UnitTest6_3.vcxproj|solutionrelative:UnitTest6_3\\UnitTest6_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{871730F5-DFBB-4B2B-A0FE-5BD72F528ECE}|lab6_3\\lab6_3.vcxproj|C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\lab6_3\\lab6_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{871730F5-DFBB-4B2B-A0FE-5BD72F528ECE}|lab6_3\\lab6_3.vcxproj|solutionrelative:lab6_3\\lab6_3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest6_3.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\UnitTest6_3\\UnitTest6_3.cpp",
+              "RelativeDocumentMoniker": "UnitTest6_3\\UnitTest6_3.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\UnitTest6_3\\UnitTest6_3.cpp",
+              "RelativeToolTip": "UnitTest6_3\\UnitTest6_3.cpp",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T21:13:31.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab6_3.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\lab6_3\\lab6_3.cpp",
+              "RelativeDocumentMoniker": "lab6_3\\lab6_3.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\\u0417\u0412\u0406\u0422\u0418 \u041B\u0410\u0411\u041E\u0420\u0410\u0422\u041E\u0420\u041D\u0418\u0425 \u0420\u041E\u0411\u0406\u0422\\lab6_3\\lab6_3\\lab6_3.cpp",
+              "RelativeToolTip": "lab6_3\\lab6_3.cpp",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T21:08:22.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
